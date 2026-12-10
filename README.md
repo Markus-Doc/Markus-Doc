@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/as%20of-November%202026-5f5753" alt="This page is as of November 2026">
   <img src="https://img.shields.io/badge/repositories-93%20total%2C%2013%20public-5f5753" alt="93 repositories in total, 13 public">
   <img src="https://img.shields.io/badge/based%20in-Brisbane%2C%20Australia-5f5753" alt="Based in Brisbane, Australia">
-  <img src="https://img.shields.io/badge/clearance-eligible%20for%20NV1%20and%20NV2-5f5753" alt="Eligible for NV1 and NV2 clearance">
+  <img src="https://img.shields.io/badge/citizenship-Australian%2C%20eligible%20for%20security%20clearance-5f5753" alt="Australian citizen, eligible for Australian Government security clearance">
 </p>
 
 I'm an AI engineer in Brisbane. I take agentic AI from the first scoping conversation through architecture, build, security controls and handover, with thirteen years of cybersecurity, IT infrastructure and operational technology behind it. Most of my current work is Checkable AI and the ontology and knowledge graph underneath it. The quickest way to judge it is to use it.
@@ -97,7 +97,7 @@ Thirteen years in cybersecurity, IT infrastructure and operational technology si
 <details>
 <summary><strong>Credentials</strong>: AWS, Oracle Cloud, Anthropic and Certificate IV in Cyber Security</summary>
 
-AWS Certified Solutions Architect, Associate. Three Oracle Cloud Infrastructure certifications, including Generative AI Professional. Anthropic Claude Certified Associate, Foundations. Certificate IV in Cyber Security. Australian citizen, eligible for NV1 and NV2.
+AWS Certified Solutions Architect, Associate. Three Oracle Cloud Infrastructure certifications, including Generative AI Professional. Anthropic Claude Certified Associate, Foundations. Certificate IV in Cyber Security. Australian citizen, eligible for Australian Government security clearance.
 
 </details>
 
